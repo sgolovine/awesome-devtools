@@ -1187,6 +1187,12 @@
       "description": "csvbox.io a no code, drop-in widget that allows you to accept spreadsheet files from users in minutes.",
       "url": "http://csvbox.io",
       "tags": ["Importer", "Spreadsheets", "SaaS"]
+    },
+    {
+      "name": "ClipPrism",
+      "description": "Find podcast and video clips backed by your transcript, then edit captions and vertical framing and export MP4s or audiograms.",
+      "url": "https://www.clipprism.com",
+      "tags": ["AI", "Video Editor", "Productivity"]
     }
   ]
 }
