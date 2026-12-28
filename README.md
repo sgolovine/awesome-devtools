@@ -62,3 +62,6 @@ After making modifications to the list. Run `npm run validate-data`. The data va
 - URL must exist
 - Description must exist
 - Must have at least one tag
+
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
